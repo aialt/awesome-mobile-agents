@@ -165,6 +165,9 @@ For general OS systems, see the section on [`General OS Systems`](#general-os-sy
 
 ## Dataset and Benchmark
 
+### 2026
+- ClawBench: Can AI Agents Complete Everyday Online Tasks? (2026) https://arxiv.org/abs/2604.08523 https://claw-bench.com/ https://github.com/reacher-z/ClawBench
+
 ### 2017
 - Scaling Instructable Agents Across Many Simulated Worlds (2017) https://arxiv.org/abs/2404.10179
 
