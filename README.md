@@ -62,6 +62,7 @@ For general OS systems, see the section on [`General OS Systems`](#general-os-sy
 | AutoDroid (Wen et al., 2024)  | Image&Text  | GPT-4     | None       | ✓      | ✗            |
 | AppAgent V2 (Li et al., 2024) | Image&Text  | GPT-4     | None       | ✓      | ✗            |
 | VLUI (Lee et al., 2024)       | Image&Text  | GPT4      | None       | ✗      | ✗            |
+| [Sol Next / System-0](https://github.com/chongyangzhang92-hub/Sol-Next) (Chongyang, 2026) | Image&Text (Pruned XML+Diff) | BYOK / Ollama | None (Off-Policy System-0 Crystallization) | ✓ (Prompt-External ΔC≡0) | ✗ |
 | **Training-based Methods**    |             |           |            |        |              |
 | MiniWob (Liu et al., 2018)    | Image       | DOMNET    | RL-based   | ✗      | ✗            |
 | MetaGUI (Sun et al., 2022)    | Image&Text  | VLM       | Pre-trained| ✗      | ✗            |
